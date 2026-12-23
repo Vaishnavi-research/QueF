@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An introduction to QueF inhibitor discovery, its four bacterial targets, and the computational components of the project.">
+  <title>Our Solution | QueF Discovery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="problem.html" aria-label="QueF Discovery — The Problem">
+      <span class="wordmark-mark" aria-hidden="true">
+        <span class="mark-bond mark-bond-one"></span>
+        <span class="mark-bond mark-bond-two"></span>
+        <span class="mark-node mark-node-one"></span>
+        <span class="mark-node mark-node-two"></span>
+        <span class="mark-node mark-node-three"></span>
+      </span>
+      <span>QueF<span class="wordmark-light"> DISCOVERY</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="problem.html">The Problem</a>
+      <a href="solution.html" aria-current="page">Our Solution</a>
+      <a href="execution.html">Execution</a>
+      <a href="pricing.html">Opportunity</a>
+      <a href="team.html">Team</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero hero-solution">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> THE PROJECT · COMPUTATIONAL DISCOVERY</p>
+        <h1>Explore a bacterial target with <em>no direct human counterpart.</em></h1>
+        <p class="hero-intro">This project computationally screens substrate-related molecules against QueF, an enzyme involved in bacterial queuosine biosynthesis. The goal is to prioritise candidates for future laboratory testing—not to claim a finished medicine.</p>
+        <a class="button-link" href="#components">Meet the components <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="target-card">
+        <span class="aside-label">TARGET ENZYME</span>
+        <div class="target-symbol" aria-hidden="true">Q<span>F</span></div>
+        <h2>QueF</h2>
+        <p>7-cyano-7-deazaguanine reductase</p>
+        <span class="target-pathway">QUEUOSINE BIOSYNTHESIS</span>
+      </div>
+      <span class="hero-index" aria-hidden="true">02 / OUR SOLUTION</span>
+    </section>
+
+    <section class="section section-paper" aria-labelledby="rationale-title">
+      <div class="section-heading">
+        <p class="eyebrow">THE SCIENTIFIC IDEA</p>
+        <h2 id="rationale-title">Investigate a pathway linked to bacterial traits.</h2>
+        <p class="section-lead">QueF participates in the production of queuosine, a modified nucleoside found in transfer RNA. Research links queuosine-modified tRNA with bacterial functions that include adhesion, biofilm formation, and virulence.</p>
+      </div>
+      <div class="pathway" aria-label="Research rationale: QueF is part of queuosine biosynthesis, which may influence virulence-associated bacterial functions">
+        <div class="pathway-node"><span>01</span><strong>QueF enzyme</strong><small>Research target</small></div>
+        <span class="pathway-arrow" aria-hidden="true">→</span>
+        <div class="pathway-node"><span>02</span><strong>Queuosine pathway</strong><small>tRNA modification</small></div>
+        <span class="pathway-arrow" aria-hidden="true">→</span>
+        <div class="pathway-node"><span>03</span><strong>Traits to investigate</strong><small>Adhesion · biofilm · virulence</small></div>
+      </div>
+      <p class="caution-note"><strong>Research rationale, not a proven treatment effect.</strong> The project has not shown that inhibiting QueF reduces biofilm formation, virulence, or infection.</p>
+    </section>
+
+    <section class="section section-dark" id="components" aria-labelledby="components-title">
+      <div class="section-heading section-heading-light">
+        <p class="eyebrow">WHAT THE PROJECT INCLUDES</p>
+        <h2 id="components-title">Four targets. One repeatable screening workflow.</h2>
+        <p class="section-lead">A shared set of substrate-like molecules was evaluated against QueF proteins from four foodborne pathogens.</p>
+      </div>
+      <div class="species-grid">
+        <article><span>01 / BIMODULAR HOMODIMER</span><h3><i>Aeromonas hydrophila</i></h3></article>
+        <article><span>02 / BIMODULAR HOMODIMER</span><h3><i>Yersinia enterocolitica</i></h3></article>
+        <article><span>03 / UNIMODULAR HOMODECAMER</span><h3><i>Bacillus cereus</i></h3></article>
+        <article><span>04 / UNIMODULAR HOMODECAMER</span><h3><i>Staphylococcus aureus</i></h3></article>
+      </div>
+      <div class="component-grid">
+        <article class="component-card">
+          <span class="component-index">A</span>
+          <h3>Predicted protein structures</h3>
+          <p>AlphaFold3 models and confidence measures provide the receptor structures for computational screening.</p>
+        </article>
+        <article class="component-card">
+          <span class="component-index">B</span>
+          <h3>Substrate-related library</h3>
+          <p>86 PubChem compounds: the natural substrate preQ₀ and 85 structurally similar analogues.</p>
+        </article>
+        <article class="component-card">
+          <span class="component-index">C</span>
+          <h3>Validated docking workflow</h3>
+          <p>AutoDock Vina screening preceded by re-docking controls against experimental QueF structures.</p>
+        </article>
+        <article class="component-card">
+          <span class="component-index">D</span>
+          <h3>Candidate analysis</h3>
+          <p>Binding poses, catalytic-site proximity, protein interactions, and predicted ADMET properties help prioritise follow-up candidates.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="problem.html">
+      <span class="wordmark-mark footer-mark" aria-hidden="true">
+        <span class="mark-bond mark-bond-one"></span>
+        <span class="mark-bond mark-bond-two"></span>
+        <span class="mark-node mark-node-one"></span>
+        <span class="mark-node mark-node-two"></span>
+        <span class="mark-node mark-node-three"></span>
+      </span>
+      <span>QueF<span> DISCOVERY</span></span>
+    </a>
+    <p>Computational research project · Conrad Challenge Stage 2</p>
+    <nav aria-label="Footer navigation">
+      <a href="problem.html">The Problem</a>
+      <a href="execution.html">Execution</a>
+      <a href="pricing.html">Opportunity</a>
+      <a href="team.html">Team</a>
+    </nav>
+  </footer>
+</body>
+</html>

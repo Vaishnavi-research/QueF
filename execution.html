@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The QueF inhibitor discovery workflow, computational validation, docking results, and experimental limitations.">
+  <title>Execution & Results | QueF Discovery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="problem.html" aria-label="QueF Discovery — The Problem">
+      <span class="wordmark-mark" aria-hidden="true">
+        <span class="mark-bond mark-bond-one"></span>
+        <span class="mark-bond mark-bond-two"></span>
+        <span class="mark-node mark-node-one"></span>
+        <span class="mark-node mark-node-two"></span>
+        <span class="mark-node mark-node-three"></span>
+      </span>
+      <span>QueF<span class="wordmark-light"> DISCOVERY</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="problem.html">The Problem</a>
+      <a href="solution.html">Our Solution</a>
+      <a href="execution.html" aria-current="page">Execution</a>
+      <a href="pricing.html">Opportunity</a>
+      <a href="team.html">Team</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero page-hero-dark">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> METHOD → COMPUTATIONAL EVIDENCE</p>
+      <h1>From protein models to a <em>ranked shortlist.</em></h1>
+      <p class="hero-intro">A five-stage workflow generated and compared docking poses across four bacterial targets. The results are computational predictions that still need laboratory confirmation.</p>
+      <span class="hero-index" aria-hidden="true">03 / EXECUTION</span>
+    </section>
+
+    <section class="section section-paper" aria-labelledby="workflow-title">
+      <div class="section-heading">
+        <p class="eyebrow">THE WORKFLOW</p>
+        <h2 id="workflow-title">Five steps, from sequence to candidate.</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-step">
+          <span class="timeline-number">01</span>
+          <div>
+            <p class="timeline-kicker">MODEL THE TARGETS</p>
+            <h3>Predict four QueF structures.</h3>
+            <p>QueF sequences were retrieved from UniProt and modelled with AlphaFold3 because experimental structures for these specific organisms were unavailable. Reported mean pLDDT values were 84.80–91.32; ipTM values were at least 0.83.</p>
+          </div>
+          <span class="timeline-status">ALPHAFOLD3</span>
+        </article>
+        <article class="timeline-step">
+          <span class="timeline-number">02</span>
+          <div>
+            <p class="timeline-kicker">PREPARE THE LIBRARY</p>
+            <h3>Build a set of 86 molecules.</h3>
+            <p>The library contained natural substrate preQ₀ and 85 PubChem analogues selected at a 90% Tanimoto similarity threshold. Ligands were minimised and prepared with protonation states at pH 7.4.</p>
+          </div>
+          <span class="timeline-status">86 COMPOUNDS</span>
+        </article>
+        <article class="timeline-step">
+          <span class="timeline-number">03</span>
+          <div>
+            <p class="timeline-kicker">CHECK THE METHOD</p>
+            <h3>Re-dock known ligands into QueF.</h3>
+            <p>Protocol checks used experimental structures PDB 3BP1 and 4F8B. Redocking RMSD values were 0.58 Å and 0.85 Å, both below the project's 2.0 Å acceptance threshold.</p>
+          </div>
+          <span class="timeline-status">RMSD &lt; 2 Å</span>
+        </article>
+        <article class="timeline-step">
+          <span class="timeline-number">04</span>
+          <div>
+            <p class="timeline-kicker">SCREEN FOUR TARGETS</p>
+            <h3>Run docking in triplicate.</h3>
+            <p>Each of the 86 compounds was docked against four predicted QueF targets in three independent runs using AutoDock Vina: 1,032 docking runs and 9,288 generated poses.</p>
+          </div>
+          <span class="timeline-status">9,288 POSES</span>
+        </article>
+        <article class="timeline-step">
+          <span class="timeline-number">05</span>
+          <div>
+            <p class="timeline-kicker">PRIORITISE CANDIDATES</p>
+            <h3>Review interactions and predicted properties.</h3>
+            <p>Binding scores, catalytic cysteine proximity, protein–ligand contacts, and predicted ADMET properties were used to identify compounds for future experimental testing.</p>
+          </div>
+          <span class="timeline-status">FOLLOW-UP LIST</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="results-section" aria-labelledby="results-title">
+      <div class="section-heading section-heading-light">
+        <p class="eyebrow">REPORTED DOCKING RESULTS</p>
+        <h2 id="results-title">One candidate ranked strongly across all four targets.</h2>
+        <p class="section-lead">PubChem CID 136078528 had more favourable predicted docking scores than natural substrate preQ₀ in the project report.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="results-table">
+          <thead>
+            <tr>
+              <th scope="col">Target</th>
+              <th scope="col">CID 136078528</th>
+              <th scope="col">Natural substrate preQ₀</th>
+              <th scope="col">Candidate rank</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><i>A. hydrophila</i></th><td>−7.70 ± 0.10</td><td>−6.07</td><td>2nd</td></tr>
+            <tr><th scope="row"><i>Y. enterocolitica</i></th><td>−8.03 ± 0.06</td><td>−6.80</td><td>1st</td></tr>
+            <tr><th scope="row"><i>B. cereus</i></th><td>−7.80 ± 0.26</td><td>−6.67</td><td>2nd</td></tr>
+            <tr><th scope="row"><i>S. aureus</i></th><td>−8.20 ± 0.00</td><td>−6.57</td><td>1st</td></tr>
+          </tbody>
+          <caption>Reported docking scores in kcal/mol. More negative scores indicate more favourable predicted binding in this docking model; they are not measured binding affinities or enzyme inhibition.</caption>
+        </table>
+      </div>
+      <div class="result-notes">
+        <article><span class="result-accent">LEAD</span><h3>PubChem CID 136078528</h3><p>Ranked first for <i>Y. enterocolitica</i> and <i>S. aureus</i>, and second for the other two targets.</p></article>
+        <article><span class="result-accent">ALSO PRIORITISED</span><h3>Three recurring candidates</h3><p>PubChem CIDs 135453901, 135516618, and 135502612 were also identified for follow-up.</p></article>
+        <article><span class="result-accent">NEXT MILESTONE</span><h3>Test in a laboratory</h3><p>Recombinant protein, enzyme-inhibition, bacterial phenotype, and safety studies remain to be done.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-paper" aria-labelledby="limits-title">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT THE RESULTS DO NOT SHOW</p>
+        <h2 id="limits-title">Docking is a starting point—not proof of a drug.</h2>
+      </div>
+      <div class="limits-grid">
+        <article><span class="limit-mark">A</span><h3>No activity confirmed</h3><p>No enzyme inhibition assay has established that any candidate blocks QueF.</p></article>
+        <article><span class="limit-mark">B</span><h3>No biological effect tested</h3><p>Growth, biofilm, adhesion, infection, and safety experiments have not been performed.</p></article>
+        <article><span class="limit-mark">C</span><h3>Predicted structures</h3><p>Target models and docking scores have inherent limitations and require experimental follow-up.</p></article>
+      </div>
+      <p class="research-disclaimer">All results shown are computational predictions reported by the project. They do not establish clinical efficacy, safety, or reduced antimicrobial resistance.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="problem.html">
+      <span class="wordmark-mark footer-mark" aria-hidden="true">
+        <span class="mark-bond mark-bond-one"></span>
+        <span class="mark-bond mark-bond-two"></span>
+        <span class="mark-node mark-node-one"></span>
+        <span class="mark-node mark-node-two"></span>
+        <span class="mark-node mark-node-three"></span>
+      </span>
+      <span>QueF<span> DISCOVERY</span></span>
+    </a>
+    <p>Computational research project · Conrad Challenge Stage 2</p>
+    <nav aria-label="Footer navigation">
+      <a href="problem.html">The Problem</a>
+      <a href="solution.html">Our Solution</a>
+      <a href="pricing.html">Opportunity</a>
+      <a href="team.html">Team</a>
+    </nav>
+  </footer>
+</body>
+</html>
